@@ -13,6 +13,8 @@ public class Main {
 
         System.out.println("Holiii " + nombre);
 
+        System.out.println("Chao, hasta luego " + nombre);
+
 
     }
 }
