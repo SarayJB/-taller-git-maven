@@ -3,3 +3,6 @@
 ### Autor: Saray Jimenez Botero
 
 Taller de git para mejorar mis habilidades utilizando git y gitHub
+
+## Aprendizajes:
+Aprendi como puedo utilizar diferentes comandos para crear commits localmente y luego subirlos a gitHub
